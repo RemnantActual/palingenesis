@@ -130,7 +130,7 @@ footer .sig{font:700 .85rem/1 var(--display);letter-spacing:.35em;color:var(--mu
     <div class="kicker">The collected record</div>
     <h1>Palingenesis</h1>
     <div class="greek">παλιγγενεσία &middot; rebirth, the world made again</div>
-    <p class="tagline">The canon reference. What is true in the verse, what isn't, and the texts it all comes from: check here before you write.</p>
+    <p class="tagline">The canon reference. What is true in the verse, and the texts it all comes from: check here before you write.</p>
     <div class="status"><span>Reality <b>266</b></span><span>Drift <b>measured</b></span><span>Account <b>open</b></span></div>
     <div><a class="begin" href="#how-to-use-this">Open the reference</a></div>
   </div>
@@ -879,6 +879,7 @@ Leaf 5 — The first clerk
 <a class="top" href="#top" aria-label="Back to top">TOP ↑</a>
 
 <script>
+(()=>{
 // highlight the current section in the contents, show the back-to-top button
 const links=[...document.querySelectorAll('nav.toc a')];
 const byId=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
@@ -904,6 +905,7 @@ document.querySelectorAll('nav.toc a').forEach(a=>a.addEventListener('click',()=
   if(matchMedia('(max-width:960px)').matches) a.closest('details').open=false;
 }));
 if(matchMedia('(max-width:960px)').matches) document.querySelector('nav.toc details').open=false;
+})();
 </script>
 </body>
 </html>
