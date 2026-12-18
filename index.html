@@ -50,6 +50,15 @@ a:hover{color:#fff;border-bottom-color:var(--gold)}
 .begin{display:inline-block;margin-top:2.6rem;font:600 .8rem/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--ink);
   border:1px solid var(--gold);padding:1rem 1.6rem}
 .begin:hover{background:var(--gold);color:var(--bg)}
+.begins{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2.6rem}.begins .begin{margin:0}
+.begin.web{background:var(--gold);color:var(--bg);border-color:var(--gold)}.begin.web:hover{background:var(--gold2);border-color:var(--gold2)}
+.webcard{display:block;border:1px solid var(--gold);background:var(--panel);padding:1rem 1.1rem;margin:0 0 1.6rem;color:var(--ink)}
+.webcard:hover{background:var(--panel2);color:var(--ink);border-color:var(--gold2)}
+.webcard .k{display:block;font:600 .68rem/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--red);margin:0 0 .55rem}
+.webcard .t{display:block;font:700 1.05rem/1.25 var(--display);letter-spacing:.06em;color:var(--gold2)}
+.webcard .d{display:block;font:400 .95rem/1.45 var(--serif);color:var(--muted);margin-top:.35rem}
+main .webcard{padding:1.4rem 1.5rem;margin:1.6rem 0 2.2rem}main .webcard .t{font-size:1.4rem}main .webcard .d{font-size:1.05rem}
+.webcard .go{display:inline-block;margin-top:.9rem;font:600 .72rem/1 var(--mono);letter-spacing:.25em;text-transform:uppercase;color:var(--bg);background:var(--gold);padding:.7rem 1rem}
 
 /* layout */
 .wrap{display:grid;grid-template-columns:17.5rem minmax(0,1fr);gap:4rem;max-width:78rem;margin:0 auto;padding:4rem 2rem 6rem}
@@ -126,6 +135,7 @@ footer .sig{font:700 .85rem/1 var(--display);letter-spacing:.35em;color:var(--mu
 .find li b{display:block;color:var(--ink);font-weight:600}
 .find mark{background:none;color:var(--amber)}
 nav.toc.finding details{display:none}
+nav.toc.finding .webcard{display:none}
 ::highlight(found){background:var(--gold);color:var(--bg)}
 
 /* small screens */
@@ -137,6 +147,7 @@ nav.toc.finding details{display:none}
   .find input{background:var(--bg);margin-bottom:1rem}
   nav.toc details summary{cursor:pointer;padding:1rem 1.1rem;font:600 .75rem/1 var(--mono);letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
   nav.toc details>ol{padding:0 1.1rem 1.1rem}
+  nav.toc .webcard{margin:0 1rem 1rem}
   nav.toc h2{display:none}
   body{font-size:1.1rem}
 }
@@ -152,7 +163,7 @@ nav.toc.finding details{display:none}
     <div class="greek">παλιγγενεσία &middot; rebirth, the world made again</div>
     <p class="tagline">The canon reference. What is true in the verse, and the texts it all comes from: check here before you write.</p>
     <div class="status"><span>Reality <b>266</b></span><span>Drift <b>measured</b></span><span>Account <b>open</b></span></div>
-    <div><a class="begin" href="#how-to-use-this">Open the reference</a></div>
+    <div class="begins"><a class="begin" href="#how-to-use-this">Open the reference</a><a class="begin web" href="connections.html">See the connection web</a></div>
   </div>
 </header>
 
@@ -162,6 +173,7 @@ nav.toc.finding details{display:none}
       <input id="find" type="search" placeholder="Search the record" aria-label="Search the record" autocomplete="off" spellcheck="false">
       <div id="found" aria-live="polite"></div>
     </div>
+    <a class="webcard" href="connections.html"><span class="k">New</span><span class="t">The connection web &rarr;</span><span class="d">Every event and what it touches. Filter by character.</span></a>
     <details open><summary>Contents</summary>
       <h2>Contents</h2>
       <ol><li><a href="#how-to-use-this">How to use this</a></li><li><a href="#the-verse">The verse</a></li><li><a href="#cosmology">Cosmology</a><ol><li><a href="#the-source-and-the-hadeon">The Source and the Hadeon</a></li><li><a href="#the-keys">The keys</a></li><li><a href="#snapshots-drift-and-the-loop">Snapshots, drift and the Loop</a></li><li><a href="#the-fraud-and-wonderland">The Fraud and Wonderland</a></li><li><a href="#operation-halcyon-and-the-long-calm">Operation Halcyon and the Long Calm</a></li><li><a href="#hell">Hell</a></li></ol></li><li><a href="#how-things-work">How things work</a><ol><li><a href="#a-person">A person</a></li><li><a href="#spells-hexes-and-prayer">Spells, hexes and prayer</a></li><li><a href="#the-ledger">The ledger</a></li><li><a href="#larry-s-bond">Larry's bond</a></li><li><a href="#r-e-a-l">R.E.A.L.</a></li><li><a href="#georgia">Georgia</a></li></ol></li><li><a href="#characters">Characters</a><ol><li><a href="#larry">Larry</a></li><li><a href="#larry-s-host">Larry's host</a></li><li><a href="#remnant-1">Remnant-1</a></li><li><a href="#lena">Lena</a></li><li><a href="#wraith">Wraith</a></li><li><a href="#jerry">Jerry</a></li><li><a href="#j-st-clair">J. St. Clair</a></li><li><a href="#the-blank-page">The Blank Page</a></li><li><a href="#anubis-and-the-old-gods">Anubis and the old gods</a></li></ol></li><li><a href="#organizations-and-places">Organizations and places</a><ol><li><a href="#remnant-division">Remnant Division</a></li><li><a href="#the-foundation">The Foundation</a></li><li><a href="#genesis-global">Genesis Global</a></li><li><a href="#the-lithia-springs-house">The Lithia Springs house</a></li><li><a href="#nightmare-s-gate-and-delusional-descent">Nightmare's Gate and Delusional Descent</a></li><li><a href="#the-digital-realm">The Digital Realm</a></li></ol></li><li><a href="#objects-and-documents">Objects and documents</a><ol><li><a href="#scp-7080-philosopher">SCP-7080, "Philosopher"</a></li><li><a href="#the-activation-key-salt-ledger-crown">The activation key: SALT / LEDGER / CROWN</a></li><li><a href="#the-deed-of-soul">The Deed of Soul</a></li><li><a href="#the-ledger-3">The Ledger</a></li><li><a href="#the-gospel-of-larry-2">The Gospel of Larry</a></li><li><a href="#the-seven-sigils">The Seven Sigils</a></li></ol></li><li><a href="#timeline">Timeline</a><ol><li><a href="#the-record">The record</a></li><li><a href="#the-story">The story</a></li></ol></li><li><a href="#sources">Sources</a><ol><li><a href="#entries-0000-and-0003-directive-0004">Entries 0000 and 0003, Directive 0004</a></li><li><a href="#the-ledger-3">The Ledger</a></li><li><a href="#the-gospel-of-larry-2">The Gospel of Larry</a></li><li><a href="#the-leaf-outline-book-i-plan">The Leaf outline (Book I plan)</a></li><li><a href="#r-e-a-l-program">R.E.A.L. Program</a></li><li><a href="#digital-realm-log">Digital Realm Log</a></li><li><a href="#the-end-of-hell">The End of Hell</a></li></ol></li></ol>
@@ -291,7 +303,7 @@ nav.toc.finding details{display:none}
 <section class="layer" aria-labelledby="timeline">
 <h2 id="timeline">Timeline</h2>
 <p>How the record's eras line up with the 2026 story is unwritten. Keep the two lists separate.</p>
-<p><a href="connections.html">See how every event connects</a>: a zoomable web of the whole timeline, with filters for each character.</p>
+<a class="webcard" href="connections.html"><span class="k">The connection web</span><span class="t">See how every event connects</span><span class="d">A zoomable web of the whole timeline. Tap an event to light up what it touches, or follow one character through all of it.</span><span class="go">Open the web &rarr;</span></a>
 <h3 id="the-record">The record</h3>
 <ol><li><strong>The Hadeon.</strong> The Source splits into the ledgers; the keys are cut; snapshot 00000001.</li><li><strong>After the Hadeon.</strong> The Fraud, Wonderland and the empty chair; the five Spirals. Snapshot 02,714,388, drift 0.03%.</li><li><strong>The Long Calm.</strong> Directive 0004, Operation Halcyon. Snapshot 02,714,389, drift 0.00%.</li></ol>
 <h3 id="the-story">The story</h3>
