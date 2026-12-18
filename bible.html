@@ -36,12 +36,12 @@ a:hover{color:#fff;border-bottom-color:var(--gold)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* header */
-.topnav{display:flex;gap:1.4rem;flex-wrap:wrap;justify-content:space-between;align-items:center;max-width:84rem;margin:0 auto;padding:1.2rem 2rem 0;
-  font:600 .72rem/1 var(--mono);letter-spacing:.25em;text-transform:uppercase}
-.topnav a{border:0;color:var(--muted)}.topnav a:hover{color:var(--gold2)}
-.topnav .links{display:flex;gap:1.4rem;flex-wrap:wrap}
-header.head{max-width:84rem;margin:0 auto;padding:3rem 2rem 2rem;border-bottom:1px solid var(--rule)}
-header.head h1{font:700 clamp(2.2rem,7vw,4.6rem)/1 var(--display);letter-spacing:.12em;margin:.9rem 0 .8rem;text-shadow:0 0 40px rgba(201,164,87,.18)}
+header.head{max-width:84rem;margin:0 auto;padding:22px 2rem 2rem;border-bottom:1px solid var(--rule)}
+.back{font:600 13px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;border:0;color:var(--muted)}
+.back:hover{color:var(--gold2)}
+.back{display:inline-block;white-space:nowrap;margin:0 22px 6px 0}
+.head-kicker{display:block;margin-top:18px;font:600 13px/1 var(--mono);letter-spacing:.32em;color:#ea6a5c;text-transform:uppercase}
+header.head h1{font:700 clamp(32px,7vw,52px)/1.05 var(--display);letter-spacing:.08em;margin:10px 0 8px;color:var(--ink)}
 header.head .lede{max-width:48rem;color:var(--muted);margin:0 0 .6rem}
 header.head .lede strong{color:var(--ink);font-weight:600}
 .trans{display:flex;flex-wrap:wrap;gap:.5rem 1.6rem;font:400 .78rem/1.4 var(--mono);color:var(--faint);letter-spacing:.12em;text-transform:uppercase;margin-top:1.2rem}
@@ -184,7 +184,7 @@ details.panel.syn[open] summary::before,details.panel.lorep[open] summary::befor
 
 /* small screens: stack the three translations per verse */
 @media (max-width:820px){
-  .topnav,header.head,.bar-in,.page{padding-left:1.1rem;padding-right:1.1rem}
+  header.head,.bar-in,.page{padding-left:1.1rem;padding-right:1.1rem}
   header.head{padding-top:2rem}
   body{font-size:1.1rem}
   .bar-in{gap:.5rem .6rem;padding-top:.55rem;padding-bottom:.55rem}
@@ -203,12 +203,10 @@ details.panel.syn[open] summary::before,details.panel.lorep[open] summary::befor
 </style>
 </head>
 <body>
-<nav class="topnav" aria-label="Site">
-  <a href="index.html">&larr; Palingenesis</a>
-  <span class="links"><a href="#overview">Overview</a><a href="index.html">The reference</a><a href="connections.html">The connection web</a><a href="bible-web.html">The Bible web</a></span>
-</nav>
+
 <header class="head" id="top">
-  <div class="kicker">Canon</div>
+  <a class="back" href="./">← The reference</a><a class="back" href="connections.html">The connection web</a><a class="back" href="bible-web.html">The Bible web →</a>
+  <span class="kicker head-kicker">Palingenesis</span>
   <h1>The Bible</h1>
   <p class="lede">Three public-domain English translations side by side, all <strong>66 books</strong> of the Protestant canon: the <strong>King James Version (1769)</strong>, the <strong>American Standard Version (1901)</strong> and the <strong>World English Bible</strong>.</p>
   <p class="lede">It is presented <strong>unaltered, as canon</strong>. Nothing in the verse text is edited, paraphrased or reinterpreted for the lore. Around the text there are mechanical <a href="#about">agreement notes</a> that count shared words between the three, and <a href="#overview">summaries</a> and lore notes, each marked <span class="ns">Summary — not scripture</span> or <span class="ns lore">Lore — not scripture</span>.</p>

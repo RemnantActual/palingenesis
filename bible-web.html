@@ -35,8 +35,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 header.top{max-width:1240px;margin:0 auto;padding:22px 18px 10px}
 .back{font:600 13px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;border:0;color:var(--muted)}
 .back:hover{color:var(--gold2)}
-.back+.back{margin-left:22px}
-.navs{display:flex;flex-wrap:wrap;gap:10px 22px}.navs .back+.back{margin-left:0}
+.back{display:inline-block;white-space:nowrap;margin:0 22px 6px 0}
+.navs{display:flex;flex-wrap:wrap;gap:10px 22px}.navs .back{margin:0}
 .kicker{display:block;margin-top:18px;font:600 13px/1 var(--mono);letter-spacing:.32em;color:var(--red2);text-transform:uppercase}
 h1{font:700 clamp(32px,7vw,52px)/1.05 var(--display);letter-spacing:.08em;margin:10px 0 8px;color:var(--ink)}
 .lede{color:var(--muted);margin:0;max-width:40rem}
@@ -199,7 +199,7 @@ svg text{font-family:var(--serif)}
 </head>
 <body>
 <header class="top">
-  <nav class="navs" aria-label="Site"><a class="back" href="./">← The reference</a><a class="back" href="connections.html">The lore web</a><a class="back" href="bible.html">The Bible →</a></nav>
+  <nav class="navs" aria-label="Site"><a class="back" href="./">← The reference</a><a class="back" href="connections.html">The connection web</a><a class="back" href="bible.html">The Bible →</a></nav>
   <span class="kicker">Palingenesis</span>
   <h1>The Bible web</h1>
   <p class="lede" id="lede">The Bible’s storyline, Genesis to Revelation, as a web: what leads to what, and where a later passage quotes an earlier one. Every quote is the King James text, and every event opens on the Bible page. Tap a section to open it, then tap an event to light up what it connects to.</p>
